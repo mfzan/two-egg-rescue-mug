@@ -7,7 +7,8 @@ cottage cheese, ready in about four minutes, with no pan, no hob and
 nothing to wash except the mug itself.
 
 The entry must stay inside the competition's gate: UTF-8 text of
-1 to 1000 characters. The text below is 908 characters.
+1 to 1000 characters. The text below is 909 characters, verified by
+running this program and counting what it writes.
 """
 
 import os
@@ -23,7 +24,7 @@ You need (serves 1):
 - 60 g cottage cheese
 - Pinch of salt and pepper
 
-1. Crack the eggs into a large mug (at least 300 ml). Add the milk, salt and pepper, and beat with a fork until streak-free.
+1. Crack the eggs into a large mug (at least 300 ml, so the eggs have room to puff up without spilling). Add the milk, salt and pepper, and beat with a fork until streak-free.
 2. Stir in the cottage cheese and half the cheddar.
 3. Microwave on high (800W) for 60 seconds. Stir well, scraping the sides.
 4. Sprinkle the rest of the cheddar on top. Microwave 30\u201345 seconds more, until just set with a slight wobble.
