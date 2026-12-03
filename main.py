@@ -7,7 +7,7 @@ cottage cheese, ready in about four minutes, with no pan, no hob and
 nothing to wash except the mug itself.
 
 The entry must stay inside the competition's gate: UTF-8 text of
-1 to 1000 characters. The text below is 909 characters, verified by
+1 to 1000 characters. The text below is 960 characters, verified by
 running this program and counting what it writes.
 """
 
